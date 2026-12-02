@@ -25,9 +25,6 @@ Screenshots will be added here.
 <img width="721" height="679" alt="sshot-22" src="https://github.com/user-attachments/assets/4592fc32-6d74-4be3-9a5f-83a560230136" />
 
 
-| EXE Converter | License Management |
-|---|---|
-| Coming soon | Coming soon |
 
 ## ⚙️ System Requirements
 
